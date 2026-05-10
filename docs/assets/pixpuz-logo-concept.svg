@@ -1,0 +1,22 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="1024" rx="224" fill="#FFF7EC"/>
+  <rect x="216" y="216" width="592" height="592" rx="104" fill="#35D6A6"/>
+  <g filter="url(#shadow)">
+    <rect x="320" y="284" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="444" y="284" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="568" y="284" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="320" y="408" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="568" y="408" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="320" y="532" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="444" y="532" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="568" y="532" width="104" height="104" rx="12" fill="#242424"/>
+    <rect x="320" y="656" width="104" height="104" rx="12" fill="#242424"/>
+  </g>
+  <rect x="612" y="648" width="112" height="112" rx="14" fill="#FF6B5A" stroke="#FFF7EC" stroke-width="20"/>
+  <rect x="352" y="316" width="40" height="40" rx="6" fill="#FFF7EC" opacity="0.95"/>
+  <defs>
+    <filter id="shadow" x="292" y="268" width="408" height="528" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="12" flood-color="#168766" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+</svg>
